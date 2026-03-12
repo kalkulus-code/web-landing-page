@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatika UNSIL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/logo.png" alt="Logo UNSIL">
+            <img src="assets/logo2.jpg" alt="Logo IF">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#kegiatan">Kegiatan</a></li>
+            <li><a href="#kurikulum">Kurikulum</a></li>
+            <li><a href="#prospek">Prospek</a></li>
+            <li><a href="#fasilitas">Fasilitas</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+        </ul>
+        <div class="menu-btn">☰</div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-text">
+            <h1>Program Studi <span class="highlight">Informatika</span></h1>
+            <p>Universitas Siliwangi Tasikmalaya</p>
+            <a href="#tentang" class="btn">Pelajari Lebih Lanjut</a>
+        </div>
+    </section>
+
+    <div class="info-bg">
+        <section id="tentang" class="section">
+            <h2>Tentang Informatika</h2>
+            <p class="section-desc">
+                Program Studi Informatika Universitas Siliwangi merupakan program studi yang berfokus pada pengembangan ilmu komputer dan teknologi informasi. Mahasiswa dibekali dengan kemampuan pemrograman, pengolahan data, kecerdasan buatan, jaringan komputer, serta pengembangan perangkat lunak modern.
+            </p>
+            <div class="stats">
+                <div class="stat">
+                    <h3>800+</h3>
+                    <p>Mahasiswa</p>
+                </div>
+                <div class="stat">
+                    <h3>30+</h3>
+                    <p>Dosen</p>
+                </div>
+                <div class="stat">
+                    <h3>4</h3>
+                    <p>Laboratorium</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kegiatan" class="section">
+            <h2>Kegiatan Mahasiswa</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="assets/praktikum.jpeg" alt="Praktikum">
+                    <h3>Praktikum</h3>
+                    <p>Pelatihan pemrograman web dan mobile.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/hackathon.jpeg" alt="Hackathon">
+                    <h3>Hackathon</h3>
+                    <p>Seminar PIDI-DIGDAYA x Hackathon.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/seminar.jpeg" alt="Seminar">
+                    <h3>Seminar Teknologi</h3>
+                    <p>Belajar langsung dari praktisi industri IT.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kurikulum" class="section">
+            <h2>Kurikulum Unggulan</h2>
+            <p class="section-desc">Membekali mahasiswa dengan kemampuan pemrograman, pengolahan data, hingga kecerdasan buatan.</p>
+            <div class="cards grid-cards">
+                <div class="card-small">Algoritma & Pemrograman</div>
+                <div class="card-small">Struktur Data</div>
+                <div class="card-small">Basis Data</div>
+                <div class="card-small">Rekayasa Perangkat Lunak</div>
+                <div class="card-small">Kecerdasan Buatan</div>
+                <div class="card-small">Jaringan Komputer</div>
+            </div>
+        </section>
+
+        <section id="prospek" class="section">
+            <h2>Prospek Kerja</h2>
+            <p class="section-desc">Peluang karier luas di berbagai industri teknologi dan digital.</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Software Engineer</h3>
+                    <p>Mengembangkan aplikasi web, mobile, dan sistem digital.</p>
+                </div>
+                <div class="card">
+                    <h3>Data Scientist</h3>
+                    <p>Menganalisis data untuk mendukung keputusan bisnis.</p>
+                </div>
+                <div class="card">
+                    <h3>Cyber Security</h3>
+                    <p>Melindungi sistem komputer dari ancaman digital.</p>
+                </div>
+                <div class="card">
+                    <h3>UI/UX Designer</h3>
+                    <p>Merancang tampilan aplikasi agar mudah digunakan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="fasilitas" class="section">
+            <h2>Fasilitas Kampus</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="assets/fasilitas2.jpg" alt="Lab Komputer">
+                    <h3>Laboratorium Komputer</h3>
+                </div>
+                <div class="card">
+                    <img src="assets/fasilitas1.jpg" alt="Ruang Diskusi">
+                    <h3>Ruang Diskusi Mahasiswa</h3>
+                </div>
+                <div class="card">
+                    <img src="assets/ruangKelas.jpg" alt="Ruang Kelas">
+                    <h3>Ruang Kelas</h3>
+                </div>
+                <div class="card">
+                    <img src="assets/ruangSidang.jpg" alt="Ruang Sidang">
+                    <h3>Ruang Sidang Skripsi</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri" class="section">
+            <h2>Galeri Kegiatan</h2>
+            <div class="gallery">
+                <img src="assets/kegiatan1.jpeg" alt="Kegiatan 1" onclick="openImage(this)">
+                <img src="assets/kegiatan2.jpeg" alt="Kegiatan 2" onclick="openImage(this)">
+                <img src="assets/kegiatan3.jpeg" alt="Kegiatan 3" onclick="openImage(this)">
+            </div>
+        </section>
+    </div>
+
+    <div id="popup">
+        <span class="close-btn">&times;</span>
+        <img id="popup-img">
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Informatika UNSIL</h3>
+                <p>Program Studi Informatika Universitas Siliwangi Tasikmalaya yang berfokus pada inovasi digital.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Hubungi Kami</h3>
+                <p>Email: informatika@unsil.ac.id</p>
+                <p>Telp: (0265) 323532</p>
+                <p>Tasikmalaya, Jawa Barat</p>
+                <div class="socials">
+                    <a href="https://www.instagram.com/if.unsil?igsh=MXByeHEwMHl4ZHJ3dA==" target="_blank">
+                        <img src="assets/instagram.jpg" alt="Instagram" class="social-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Program Studi Informatika Universitas Siliwangi</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
